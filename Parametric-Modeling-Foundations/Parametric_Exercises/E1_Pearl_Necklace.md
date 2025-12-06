@@ -70,6 +70,6 @@ This is not physically accurate, but it’s perfect for learning how to control 
 
 **🔹 Screenshots**
 GH Definition screenshot: definition.png
-![alt text](Parametric-Modeling-Foundations/Screenshots/E1-GH-Parametric-Pearl-Necklace.png)
+![alt text](../Screenshots/E1-GH-Parametric-Pearl-Necklace.png)
 Rhino Rendered screenshot: final_result.png
-![alt text](Parametric-Modeling-Foundations/Screenshots/E1-Rhino-Parametric-Pearl-Necklace.png)
+![alt text](../Screenshots/E1-Rhino-Parametric-Pearl-Necklace.png)
