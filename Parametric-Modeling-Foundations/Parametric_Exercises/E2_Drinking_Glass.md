@@ -13,7 +13,7 @@ The drinking glass is defined by four simple inputs:
 - Horizontal offset (b) → controls inclination
 - Height (h)
 
-![alt text](../screenshots/E2-ParametricCamp-Drinking-Glass-Explain.png)
+![alt text](../Screenshots/E2-ParametricCamp-Drinking-Glass-Explain.png)
 
 These values generate the profile curve, which is then revolved 360° to create the final shape.
 
